@@ -1,0 +1,2 @@
+# Bash necesita finales de línea LF también cuando el repositorio se clona en Windows.
+*.sh text eol=lf
